@@ -1,17 +1,57 @@
-1. Weekly period start time (or "Epoch stage start time")
-2. Weekly period end time (or "Epoch stage end time")
-3. Weekly period state (or "Epoch stage state")
-4. Current weekly period number (or "Current weekly epoch number")
-5. Next Interest claim date (or "Next yield claim date" )
-6. CurrentGeneration
-7. ReachedcurrentFunding limit 
-8. Total Interests
-9. Lock Eth Date
-10. Burn Ethie
-11. Lock Ethie
-12. Locktime
-13. Calculate locktime
-14. Calculate returns or compound interest
-15. Funding limits of each generation
-16. Ether needed to read current funding limit
-17. Funding limits
+## Introduction:
+***
+
+We have pivoted KittieFIGHT by integrating permissionless lending markets via decentralized Finance ( DEFI ), bringing an exciting passive income opportunity to Lenders. Lenders can now expect to earn Highly variable weekly interests of between 20% — 70% on capital committed to the internal KittieFIGHT treasury; “the Endowment fund contract”. The Endowment fund contract is completely opensource, user-controlled and accessible in our KittieFIGHT smart contract system.   
+The committed funds are then completely utilized in games as jackpots incentives, which MUST perform to return 10x its value in order for games to be ended and for profits/rewards to be distributed to winners and various actors such as lenders.      
+
+This new shift represents a tremendous leap forward over past setbacks in the form of changing market conditions and more recently pandemic causing global change everywhere. We are excited that the new functionality of providing passive income in the form of highly variable weekly interest to lenders via can be one small solution to global economic crises affecting most people everywhere.   
+![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending-withdraw-Gaming-Lifecycle.jpg)  
+
+- Lenders lock Ether .  
+- Lender generates a **Ethie CDP** . 
+- KittieFIGHT treasury uses in games through the week .  
+- Lenders burn Ethie during the rest day, to redeem compounded interest and Ether principal .    
+
+## Detailed Steps :   
+
+1. **Step 1**: Lenders lock Ether which, thereby lending Ether to the KittieFIGHT treasury .      
+2. **Step 2**: Lender generates a Ethie CDP ( Collaterized debt position ) .    
+     *  Ethie CDP is held and used to receive weekly interest yield from KittieFIGHT treasury .   
+     *  Ethie CDP can be traded on opensea for the Future value of the Ethie CDP due to high weekly interest yield .   
+3. **Step 3**: KittieFIGHT treasury uses all deposited funds in weekly games as jackpot incentive for players .      
+    *   Multiple games are held weekly with each of the following conditions .     
+    *   Each game as an allocated initial jackpot from the kittieFIGHT treasury .  
+    *   Player groups battle each other betting Ether to win the game and attain top ranking to earn top profit .   share . 
+    *   Each game can only end once; the final jackpot is 10 times(10x) the initial jackpot .  
+4. **Step 4**: During the week, 10% of the final Jackpot of each game is recycled to other games .    
+5. **Step 5**: On each rest day, After the working days in the week, the accumulated interest is compounded and available for Lenders to withdraw .    
+6. **Step 6**: Lenders can burn Ethie tokens to retrieve ETH principal and compounded interest accumulated over the week days . 
+7. **Step 7**: Alternatively Lenders can hold on to Ethie and continue to accumulate compounded weekly interest .   
+
+**Note** : Also is important to note that DAO stakers collectively recieve 5% of Ether pool of all weekly funds, by staking DAO tokens.
+
+
+
+## Definitions : 
+***
+
+1. **Weekly period start time** (or "Epoch stage start time"):
+2. **Weekly period end time** (or "Epoch stage end time"):
+3. **Weekly period state** (or "Epoch stage state"):
+4. **Current weekly period number** (or "Current weekly epoch number"):
+5. **Next Interest claim date** (or "Next yield claim date" ):
+6. **CurrentGeneration** :
+7. **ReachedcurrentFunding limit** :  
+8. **Total Interests** :
+9. **Lock Eth Date** :
+10. **Burn Ethie** :
+11. **Lock Ethie** :
+12. **Locktime** :
+13. **Calculate locktime** :
+14. **Calculate returns or compound interest** :
+15. **Funding limits of each generation** :
+16. **Ether needed to read current funding limit** :
+17. **Funding limits** :  
+
+
+![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending%20%26%20Gaming%20%20Lifecycle.jpg)
