@@ -10,7 +10,7 @@ This new shift represents a tremendous leap forward over past setbacks in the fo
 - Lenders lock Ether .  
 - Lender generates a **Ethie CDP** . 
 - KittieFIGHT treasury uses in games through the week .  
-- Lenders burn Ethie during the rest day, to redeem compounded interest and Ether principal .    
+- Lenders burn **Ethie CDP** during the rest day, to redeem compounded interest and Ether principal .    
 
 ## Detailed Steps :   
 
