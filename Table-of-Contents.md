@@ -1,7 +1,7 @@
 - [Table of Contents](Table-of-Contents)
 - [Wiki Home](https://github.com/kittiefight/contracts/wiki)
 - [KittieFIGHT Overview](KittieFIGHT Overview)
-- [KittieFIGHT Lending Tutorial](KittieFIGHT Overview)
+- [KittieFIGHT Lending Tutorial](https://github.com/kittiefight/contracts/wiki/KittieFIGHT-Lending-Tutorial)
 - [KittieFIGHT Gameplay](KittieFIGHT Gameplay)
 - [KittieFIGHT Ether](KittieFIGHT Ether)
 - [KittieFIGHT DAO  SuperDAO Deployment](KittieFIGHT DAO  SuperDAO Deployment)
