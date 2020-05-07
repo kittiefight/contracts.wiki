@@ -1,6 +1,3 @@
-## Introduction:
-***
-
 We have pivoted KittieFIGHT by integrating permissionless lending markets via decentralized Finance ( DEFI ), bringing an exciting passive income opportunity to Lenders. Lenders can now expect to earn Highly variable weekly interests of between 20% — 70% on capital committed to the internal KittieFIGHT treasury; “the Endowment fund contract”. The Endowment fund contract is completely opensource, user-controlled and accessible in our KittieFIGHT smart contract system.   
 The committed funds are then completely utilized in games as jackpots incentives, which MUST perform to return 10x its value in order for games to be ended and for profits/rewards to be distributed to winners and various actors such as lenders.      
 
