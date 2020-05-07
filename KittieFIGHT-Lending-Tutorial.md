@@ -8,7 +8,7 @@ This new shift represents a tremendous leap forward over past setbacks in the fo
 
 A lender can generate 20% -70 % rolling compounded interest in a periodical week following 4 major steps     
 
-- Lender locks Ether .     
+- Lender locks Ether in KittieFIGHT treasury for at least an entire week .     
 - Lender generates an **[Ethie CDP](https://rinkeby.opensea.io/assets/0x7abdb73a2ffb87479471489cc38e73301790cf43/2#about)** .    
 - KittieFIGHT treasury( Endowment ) uses collective funds in games through the week .     
 - Lenders burn **Ethie CDP** during the rest day, to redeem compounded interest and Ether principal .   
