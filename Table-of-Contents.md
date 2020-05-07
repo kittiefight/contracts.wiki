@@ -5,4 +5,4 @@
 - [KittieFIGHT Gameplay](KittieFIGHT Gameplay)
 - [KittieFIGHT Ether](KittieFIGHT Ether)
 - [KittieFIGHT DAO  SuperDAO Deployment](KittieFIGHT DAO  SuperDAO Deployment)
-- [SuperDAO DAO Staking](SuperDAO DAO Staking)
+- [SuperDAO DAO Staking](https://github.com/kittiefight/contracts/wiki/DAO-Staking)
