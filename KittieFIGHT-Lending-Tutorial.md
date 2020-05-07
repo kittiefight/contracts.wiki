@@ -5,12 +5,16 @@ We have pivoted KittieFIGHT by integrating permissionless lending markets via de
 The committed funds are then completely utilized in games as jackpots incentives, which MUST perform to return 10x its value in order for games to be ended and for profits/rewards to be distributed to winners and various actors such as lenders.      
 
 This new shift represents a tremendous leap forward over past setbacks in the form of changing market conditions and more recently pandemic causing global change everywhere. We are excited that the new functionality of providing passive income in the form of highly variable weekly interest to lenders via can be one small solution to global economic crises affecting most people everywhere.   
-![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending-withdraw-Gaming-Lifecycle.jpg)  
 
-- Lenders lock Ether .  
-- Lender generates a **Ethie CDP** . 
-- KittieFIGHT treasury uses in games through the week .  
-- Lenders burn **Ethie CDP** during the rest day, to redeem compounded interest and Ether principal .    
+A lender can generate 20% -70 % rolling compounded interest in a periodical week following 4 major steps     
+
+- Lender locks Ether .     
+- Lender generates an **[Ethie CDP](https://rinkeby.opensea.io/assets/0x7abdb73a2ffb87479471489cc38e73301790cf43/2#about)** .    
+- KittieFIGHT treasury uses in games through the week .     
+- Lenders burn **Ethie CDP** during the rest day, to redeem compounded interest and Ether principal .   
+ 
+![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending-withdraw-Gaming-Lifecycle.jpg)  
+   
 
 ## Detailed Steps :   
 
