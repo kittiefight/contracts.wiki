@@ -10,7 +10,7 @@ A lender can generate 20% -70 % rolling compounded interest in a periodical week
 
 - Lender locks Ether .     
 - Lender generates an **[Ethie CDP](https://rinkeby.opensea.io/assets/0x7abdb73a2ffb87479471489cc38e73301790cf43/2#about)** .    
-- KittieFIGHT treasury uses in games through the week .     
+- KittieFIGHT treasury( Endowment ) uses collective funds in games through the week .     
 - Lenders burn **Ethie CDP** during the rest day, to redeem compounded interest and Ether principal .   
  
 ![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending-withdraw-Gaming-Lifecycle.jpg)  
@@ -40,23 +40,24 @@ A lender can generate 20% -70 % rolling compounded interest in a periodical week
 ## Definitions : 
 ***
 
-1. **Weekly period start time** (or "Epoch stage start time"):
-2. **Weekly period end time** (or "Epoch stage end time"):
-3. **Weekly period state** (or "Epoch stage state"):
-4. **Current weekly period number** (or "Current weekly epoch number"):
-5. **Next Interest claim date** (or "Next yield claim date" ):
-6. **CurrentGeneration** :
-7. **ReachedcurrentFunding limit** :  
-8. **Total Interests** :
-9. **Lock Eth Date** :
-10. **Burn Ethie** :
-11. **Lock Ethie** :
-12. **Locktime** :
-13. **Calculate locktime** :
-14. **Calculate returns or compound interest** :
-15. **Funding limits of each generation** :
-16. **Ether needed to read current funding limit** :
-17. **Funding limits** :  
+1. **Rest day**
+2. **Weekly period start time** (or "Epoch stage start time"):
+3. **Weekly period end time** (or "Epoch stage end time"):
+4. **Weekly period state** (or "Epoch stage state"):
+5. **Current weekly period number** (or "Current weekly epoch number"):
+6. **Next Interest claim date** (or "Next yield claim date" ):
+7. **CurrentGeneration** :
+8. **ReachedcurrentFunding limit** :  
+9. **Total Interests** :
+10. **Lock Eth Date** :
+11. **Burn Ethie** :
+12. **Lock Ethie** :
+13. **Locktime** :
+14. **Calculate locktime** :
+15. **Calculate returns or compound interest** :
+16. **Funding limits of each generation** :
+17. **Ether needed to read current funding limit** :
+18. **Funding limits** :  
 
 
 ![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending%20%26%20Gaming%20%20Lifecycle.jpg)
