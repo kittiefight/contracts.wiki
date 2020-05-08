@@ -28,7 +28,7 @@ A lender can generate 20% -70 % rolling compounded interest in a periodical week
 5. **Step 5**: On each rest day, After the working days in the week, the accumulated interest is compounded and available for Lenders to withdraw .    
 6. **Step 6**: Lenders can burn Ethie tokens to retrieve ETH principal and compounded interest accumulated over the week days . 
 7. **Step 7**: Alternatively Lenders can hold on to Ethie and continue to accumulate compounded weekly interest .
-8. **Step 8**: **ETHIE** is tradable on any open marketplace like “[opensea](https://opensea.io/)” for its “**Future Value**”. For example Lenders can sell ETHIE worth 10 ETH for 100 ETH or 200 ETH on [opensea](https://opensea.io/) . This is possible because each week, a share of the cumulative Ether revenues from all the games held in a weekly period is distributed to ETHIE holders. Therefore any valuation process during a sale would consider the interest accumulated over a period of time .    
+8. **Step 8**: **ETHIE** is tradable on any open marketplace like “[opensea](https://rinkeby.opensea.io/assets/0x7abdb73a2ffb87479471489cc38e73301790cf43/2#about)” for its “**Future Value**”. For example Lenders can sell ETHIE worth 10 ETH for 100 ETH or 200 ETH on [opensea](https://rinkeby.opensea.io/assets/0x7abdb73a2ffb87479471489cc38e73301790cf43/2#about) . This is possible because each week, a share of the cumulative Ether revenues from all the games held in a weekly period is distributed to ETHIE holders. Therefore any valuation process during a sale would consider the interest accumulated over a period of time .    
 
 **Note** : Also is important to note that DAO stakers collectively recieve 5% of Ether pool of all weekly funds, by staking DAO tokens.
 
