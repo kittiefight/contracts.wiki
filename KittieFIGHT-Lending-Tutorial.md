@@ -32,7 +32,7 @@ A lender can generate 20% -70 % rolling compounded interest in a periodical week
 
 **Note** : Also is important to note that DAO stakers collectively recieve 5% of Ether pool of all weekly funds, by staking DAO tokens.
 
-
+![](https://raw.githubusercontent.com/kittiefight/Media/master/Lending%20-%20KittieFIGHT.png)
 
 ## Definitions : 
 ***
