@@ -39,7 +39,7 @@ of total program allocation are distributed over each month for duration of the 
 
 ## Bonus for early Yield Farmers :      
 **10%** or **700,000** of total 7,000,000 KTY tokens and.    
-**10%** or **700,000** of total 7,000,000 KTY tokens.    
+**10%** or **700,000** of total 7,000,000 SDAO tokens.    
 of total program allocation are distributed over each month for duration of the 6 month program as such:       
 
 - 10% or 700,000 **KTY** and **SDAO** BONUS tokens is set aside for first **7 days participating Yield farmers**.   
