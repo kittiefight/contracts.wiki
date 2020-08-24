@@ -27,7 +27,7 @@ That's it! Once you've deposited staking tokens, you can check your current stak
 
 90% or  6,300,000 of total 7,000,000 KTY tokens and.          
 90% or  6,300,000 of total 7,000,000 SDAO tokens.      
-of total program allocation are distributed over each month for duration of program as such:     
+of total program allocation are distributed over each month for duration of the 6 month program as such:     
 
 
 ### Reward unlock Rate.    
@@ -40,7 +40,7 @@ of total program allocation are distributed over each month for duration of prog
 ## Bonus for early Yield Farmers :      
 10% or 700,000 of total 7,000,000 KTY tokens and.    
 10% or 700,000 of total 7,000,000 KTY tokens.    
-of total program allocation are distributed over each month for duration of program as such:       
+of total program allocation are distributed over each month for duration of the 6 month program as such:       
 
 - 10% or 700,000 **KTY** and **SDAO** BONUS tokens is set aside for first **7 days participating Yield farmers**.   
 - Must stake within first 7 days of deployment to get bonus.   
