@@ -34,7 +34,7 @@ of total program allocation are distributed over each month for duration of the 
 |      | Month 1 | Month 2 | Month 3 | Month 4 | Month 5 | Month 6 |
 |------|---------|---------|---------|---------|---------|---------|
 | **KTY**  | 30%     | 25%     | 15%     | 10%     | 10%     | 10%     |
-| **SDAO** | 10%     | 10%     | 10%     | 15%     | 25%     | 30%     |
+| **SDAO** | 16.5%     | 16.5%     | 16.5%     | 16.5%     | 16.5%     | 17.5%     |
 
 
 ## Bonus for early Yield Farmers :      
