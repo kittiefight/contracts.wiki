@@ -60,4 +60,7 @@ We also have video walkthroughs to help you through the process:
 1. How to acquire **KTY and SDAO tokens** with Argent Wallet
 2. How to use Metamask to participate in the Uniswap V2 pool
 3. How to stake your UNI-V2 LP tokens in the **Volcano**
-4. How to read the **Volcano** Stats
+4. How to read the **Volcano** Stats.   
+
+
+[Return home](https://github.com/kittiefight/contracts/wiki).   
