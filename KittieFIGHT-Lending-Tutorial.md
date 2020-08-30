@@ -57,4 +57,8 @@ A lender can generate 20% -70 % rolling compounded interest in a periodical week
 18. **Funding limits** :  
 
 
-![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending%20%26%20Gaming%20%20Lifecycle.jpg)
+![](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/Lending%20%26%20Gaming%20%20Lifecycle.jpg).  
+
+
+
+[Return home](https://github.com/kittiefight/contracts/wiki).     
