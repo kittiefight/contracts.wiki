@@ -4,15 +4,15 @@ The KTY dutch auction is the initial KTY distribution preceding Kittiefight [Vol
 
 ## KTY Yield Farming.      
 
-[KTY Yield Farming](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/YielddFarming-gif.gif)
+![KTY Yield Farming](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/YielddFarming-gif.gif)
 
 ## About KTY Gamified token.  
 
 xxx 
-[KTY Gamified token](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/Game-Economy/KittieFIGHT-Tokenomics.png)
+![KTY Gamified token](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/Game-Economy/KittieFIGHT-Tokenomics.png)
 
 ## KittieFIGHT DAO tokens and ETHER rewards.  
 
-[KittieFIGHT SDAO tokens](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/tokens/KTY-DAO%20Distribution.png)
+![KittieFIGHT SDAO tokens](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/tokens/KTY-DAO%20Distribution.png)
 
 xxx
