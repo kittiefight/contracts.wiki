@@ -18,14 +18,17 @@ Imagine that a scare resource batch of 100 tokens are to be sold at a starting p
 
 Bidders send bids at specific times and price points. Bids represent total money buyers willing to pay for an allocated number of tokens at a specific price point during a specific time in the auction duration.
 
-Some people may buy the token at $7 really early or $5, $4, most at $3 and the token sells out at $2.5. The Exciting thing is that every one gets to pay $2.5 per token, balancing first mover advantage with democratic price allocation. This auction process makes it a fair way to make sure everyone who really wanted the limited available tokens, got them and everyone else is happy with the price.    
+Some people may buy the token at $7 really early or $5, $4, most at $3 and the token sells out at $2.5. The Exciting thing is that every one gets to pay $2.5 per token, balancing first mover advantage with democratic price allocation. This auction process makes it a fair way to make sure everyone who really wanted the limited available tokens, got them and everyone else is happy with the price. **KTY Token** will be distribute in the fair manner described allowing early holders to acquire our tokens for use in the KTY Volcano yield mining program to earn even more KTY and SDAO tokens. 
 
 
 
 
-## KTY Yield Farming.      
+## KTY Yield Farming.        
+ 
+The KittieFIGHT [Yield Farming Volcano Faucet ](https://www.kittiefight.io/yield-farming) distributes KTY and SDAO tokens to Yield Farmers who provide liquidity on Uniswap V2 while staking uniswap liquidity pool tokens in the Volcano yield farming contract. The more liquidity you provide, and for longer, over 6 months program duration, the greater share of the KTY and SDAO token pools you receive. 7% (or 7,000,000 ) of the total fixed KTY token supply and 7% (or 7,000,000 ) of the total fixed SDAO token supply is allocated to the 6 month program duration. 10% (700,000 KTY & 700,000 SDAO) of the program allocations are auto awarded to yield farmers who participate within the first 7 days of the volcano program launch, and as long as they continue till the end of the program duration.
 
 ![KTY Yield Farming](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/YielddFarming-gif.gif)
+
 
 ## About KTY Gamified token.  
 
