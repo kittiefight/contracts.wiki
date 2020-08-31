@@ -20,10 +20,10 @@ The basic staking flow is:
 * **KTY**-[yaLink](https://etherscan.io/address/0x29e240cfd7946ba20895a7a02edb25c210f9f324),     
 * **KTY**-[aLend](https://etherscan.io/address/0x7d2d3688df45ce7c552e19c27e007673da9204b8),  
 * **KTY**-[aSNX](https://etherscan.io/address/0x328c4c80bc7aca0834db37e6600a6c49e12da4de),      
-* **KTY** - [GNO](https://etherscan.io/token/0x6810e776880c02933d47db1b9fc05908e5386b96),       
-* **KTY** - [2key](https://etherscan.io/token/0xE48972fCd82a274411c01834e2f031D4377Fa2c0),      
-* **KTY** - [yETH](),       
-* **KTY** - [aYfi]().            
+* **KTY** -[GNO](https://etherscan.io/token/0x6810e776880c02933d47db1b9fc05908e5386b96),            
+* **KTY** -[2key](https://etherscan.io/token/0xE48972fCd82a274411c01834e2f031D4377Fa2c0),         
+* **KTY** -[yETH](https://etherscan.io/address/0xaa32fcf33efe7438eddeabdec0d77496939391ab),           
+* **KTY** -[aYfi](https://etherscan.io/address/0x16de59092dae5ccf4a1e6439d611fd0653f0bd01).            
    
 2. Receive UNI-V2 LP Tokens.   
 3. Stake those UNI-V2 LP Tokens in the **[Volcano](https://www.kittiefight.io/yield-farming)**.       
