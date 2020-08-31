@@ -14,7 +14,7 @@ Imagine a batch of tokens is set up in a smart contract with the following guidi
 * Number of tokens to be sold
 * Tokens to be sold
     
-Imagine that a scare resource batch of 100 tokens are to be sold at a starting price of $10 each and minimum price at $1, with the price gradually decreasing every second towards the $1 mark and over a predetermined auction duration time.
+Imagine that a scarce resource batch of 100 tokens are to be sold at a starting price of $10 each and minimum price at $1, with the price gradually decreasing every second towards the $1 mark and over a predetermined auction duration time.
 
 Bidders send bids at specific times and price points. Bids represent total money buyers willing to pay for an allocated number of tokens at a specific price point during a specific time in the auction duration.
 
