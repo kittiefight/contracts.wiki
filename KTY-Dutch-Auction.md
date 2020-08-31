@@ -1,8 +1,8 @@
 ## KTY dutch auction. 
 
-The KTY dutch auction is the initial KTY distribution preceding Kittiefight [Volcano Yield Farming](https://www.kittiefight.io/yield-farming) launch that incentivizes on-chain liquidity. Users get to set the price off KTY by sending bids during a 2 week bidding period. Users can then receive **more** KTY utility tokens and SDAO for providing KTY and WETH, ANT, yDAI,yYFI, yyCRV, yaLink, Lend, yETH, aYfi , 2key, GNO liquidity on Uniswap. [Learn more](https://www.kittiefight.io/yield-farming).         
+The KTY dutch auction is the initial KTY distribution preceding Kittiefight [Volcano Yield Farming](https://www.kittiefight.io/yield-farming) launch that incentivizes on-chain liquidity. Users get to set the price off KTY by sending bids during a 2 week bidding period. Users can then receive **more** KTY utility tokens and SDAO for providing KTY and WETH, ANT, yDAI,yYFI, yyCRV, yaLink, aLend, aSNX, yETH, aYfi , 2key, GNO,  yETH liquidity on Uniswap. [Learn more](https://www.kittiefight.io/yield-farming).![KTY Yield Farming](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/YielddFarming-gif.gif)         
 
-
+### dutch auction.  
 A dutch auction is an auction where a batch of tokens set set up to be sold to the public using a process that allows buyers to determine the price of the tokens. The process works like this :    
 
 Imagine a batch of tokens is set up in a smart contract with the following guiding parameters about the sale:
@@ -27,7 +27,6 @@ Some people may buy the token at $7 really early or $5, $4, most at $3 and the t
  
 The KittieFIGHT [Yield Farming Volcano Faucet ](https://www.kittiefight.io/yield-farming) distributes KTY and SDAO tokens to Yield Farmers who provide liquidity on Uniswap V2 while staking uniswap liquidity pool tokens in the Volcano yield farming contract. The more liquidity you provide, and for longer, over 6 months program duration, the greater share of the KTY and SDAO token pools you receive. 7% (or 7,000,000 ) of the total fixed KTY token supply and 7% (or 7,000,000 ) of the total fixed SDAO token supply is allocated to the 6 month program duration. 10% (700,000 KTY & 700,000 SDAO) of the program allocations are auto awarded to yield farmers who participate within the first 7 days of the volcano program launch, and as long as they continue till the end of the program duration.
 
-![KTY Yield Farming](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/YielddFarming-gif.gif)
 
 
 ## About KTY Gamified token.  
