@@ -18,7 +18,7 @@ Imagine that a scare resource batch of 100 tokens are to be sold at a starting p
 
 Bidders send bids at specific times and price points. Bids represent total money buyers willing to pay for an allocated number of tokens at a specific price point during a specific time in the auction duration.
 
-Some people may buy the token at $7 really early or $5, $4, most at $3 and the token sells out at $2.5. The Exciting thing is that every one gets to pay $2.5 per token, balancing first mover advantage with democratic price allocation. This auction process makes it a fair way to make sure everyone who really wanted the limited available tokens, got them and everyone else is happy with the price. **KTY Token** will be distribute in the fair manner described allowing early holders to acquire our tokens for use in the KTY Volcano yield mining program to earn even more KTY and SDAO tokens. 
+Some people may buy the token at $7 really early or $5, $4, most at $3 and the token sells out at $2.5. The Exciting thing is that every one gets to pay $2.5 per token, balancing first mover advantage with democratic price allocation. This auction process makes it a fair way to make sure everyone who really wanted the limited available tokens, got them and everyone else is happy with the price. **KTY Token** will be distributed in the fair manner described above allowing early holders to acquire our tokens for use in the KTY Volcano yield mining program to earn even more KTY and SDAO tokens as the main KittieFIGHT lending and gaming protocol is launched unto the Ethereum Main net. 
 
 
 
