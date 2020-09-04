@@ -35,9 +35,18 @@ The KittieFIGHT [Yield Farming Volcano Faucet ](https://www.kittiefight.io/yield
 xxx 
 ![KTY Gamified token](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/Game-Economy/KittieFIGHT-Tokenomics.png)
 
+
+
+##KTY Token Utility.  
+
+![KTY Token Utility](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/KTY%20Token%20Utility.png).   
+
+   
+
+
 ## KittieFIGHT DAO tokens and ETHER rewards.  
 
-![KittieFIGHT SDAO tokens](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/tokens/KTY-DAO%20Distribution.png)
+![KittieFIGHT SDAO tokens](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/tokens/KTY-DAO%20Distribution.png).   
 
 xxx.  
 
