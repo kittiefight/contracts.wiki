@@ -37,7 +37,7 @@ xxx
 
 
 
-##KTY Token Utility.  
+## KTY Token Utility.  
 
 ![KTY Token Utility](https://raw.githubusercontent.com/kittiefight/Media/master/illustrations/concepts/KTY%20Token%20Utility.png).   
 
