@@ -6,7 +6,7 @@ The KTY dutch auction is the initial KTY distribution preceding Kittiefight [Vol
 ### Dutch auction.  
 A dutch auction is an auction where a batch of tokens set set up to be sold to the public using a process that allows buyers to determine the price of the tokens. The process works like this :    
 
-### Dutch auction Tutorial.  
+### Dutch auction tutorial.  
 https://www.youtube.com/watch?v=4xO4jeQrGi0.  
 
 Imagine a batch of tokens is set up in a smart contract with the following guiding parameters about the sale:
